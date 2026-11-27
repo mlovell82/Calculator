@@ -5,6 +5,7 @@
 int main(){
     // to compile type g++ main.cpp
     // to run type ./a.exe
+    // test update
     std::string power = "";
     std::cout << "Enter a value" << std::endl;
     std::cin >> power;
